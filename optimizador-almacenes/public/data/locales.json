@@ -1,0 +1,263 @@
+[
+    {
+      "id": 60000474,
+      "nombre": "RESTAURANTE ASADOR DE ARANDA",
+      "lat": 40.466389436378634,
+      "lng": -3.6905647346318355,
+      "consumo": 5200,
+      "direccion": "CALLE CUATRO AMIGOS 7",
+      "tipo": "RESTAURANTE"
+    },
+    {
+      "id": 60000570,
+      "nombre": "BAR EL TOLEDANO",
+      "lat": 40.47126103088577,
+      "lng": -3.698876859739577,
+      "consumo": 1800,
+      "direccion": "AVENIDA ASTURIAS 59",
+      "tipo": "BAR CON COCINA"
+    },
+    {
+      "id": 60000764,
+      "nombre": "LA TOGA CAFETERIA CERVECERIA RESTAURANTE",
+      "lat": 40.46735534566217,
+      "lng": -3.693089856575261,
+      "consumo": 3500,
+      "direccion": "AVENIDA ASTURIAS 13",
+      "tipo": "BAR RESTAURANTE"
+    },
+    {
+      "id": 60001148,
+      "nombre": "MESON EL MANCHEGO",
+      "lat": 40.46752934352564,
+      "lng": -3.6929309547747864,
+      "consumo": 4800,
+      "direccion": "AVENIDA ASTURIAS 13",
+      "tipo": "RESTAURANTE"
+    },
+    {
+      "id": 60001204,
+      "nombre": "RESTAURANTE BURELA MARISQUERIA",
+      "lat": 40.46592362170404,
+      "lng": -3.6920575091139383,
+      "consumo": 5600,
+      "direccion": "CALLE CONDE DE SERRALLO 1",
+      "tipo": "RESTAURANTE"
+    },
+    {
+      "id": 60001372,
+      "nombre": "LE PETIT RESTAURANT",
+      "lat": 40.47364723712876,
+      "lng": -3.6878818379271783,
+      "consumo": 2200,
+      "direccion": "PASEO CASTELLANA 251",
+      "tipo": "BAR CON COCINA"
+    },
+    {
+      "id": 60001400,
+      "nombre": "HOTEL CABALLERO ERRANTE",
+      "lat": 40.466143055564025,
+      "lng": -3.696026487097887,
+      "consumo": 800,
+      "direccion": "CALLE PINOS ALTA 14",
+      "tipo": "CAFETERIA"
+    },
+    {
+      "id": 60001938,
+      "nombre": "BAR CAFETERIA",
+      "lat": 40.4696721925817,
+      "lng": -3.6916403581528914,
+      "consumo": 750,
+      "direccion": "CALLE MAGNOLIAS 50",
+      "tipo": "CAFETERIA"
+    },
+    {
+      "id": 60002054,
+      "nombre": "BLE MASA Y CAFE",
+      "lat": 40.465524238982525,
+      "lng": -3.692181682389636,
+      "consumo": 650,
+      "direccion": "CALLE CONDE DE SERRALLO 1",
+      "tipo": "CAFETERIA"
+    },
+    {
+      "id": 60002126,
+      "nombre": "SR",
+      "lat": 40.471206029162055,
+      "lng": -3.68847710467362,
+      "consumo": 700,
+      "direccion": "PASEO CASTELLANA 221",
+      "tipo": "CAFETERIA"
+    },
+    {
+      "id": 60002766,
+      "nombre": "BAR",
+      "lat": 40.469384869449065,
+      "lng": -3.6936578792954573,
+      "consumo": 1600,
+      "direccion": "CALLE SAN BENITO 27",
+      "tipo": "BAR CON COCINA"
+    },
+    {
+      "id": 60002933,
+      "nombre": "TABERNA ANDALUZA",
+      "lat": 40.465776294438946,
+      "lng": -3.692070652698741,
+      "consumo": 3200,
+      "direccion": "CALLE CONDE DE SERRALLO 1",
+      "tipo": "BAR RESTAURANTE"
+    },
+    {
+      "id": 60003035,
+      "nombre": "CHURRERIA MARQUEZ",
+      "lat": 40.47103943831466,
+      "lng": -3.692317934895469,
+      "consumo": 1100,
+      "direccion": "CALLE MARTIRES DE LA VENTILLA 47",
+      "tipo": "CAFETERIA"
+    },
+    {
+      "id": 60002657,
+      "nombre": "CAFETERIA EL BARRIO",
+      "lat": 40.47156555303903,
+      "lng": -3.6978721779883257,
+      "consumo": 680,
+      "direccion": "AVENIDA ASTURIAS 56",
+      "tipo": "CAFETERIA"
+    },
+    {
+      "id": 60003084,
+      "nombre": "BAR RESTAURANTE TITA-TITO",
+      "lat": 40.46917833269397,
+      "lng": -3.697827955489303,
+      "consumo": 3400,
+      "direccion": "PLAZA DONOSO 4",
+      "tipo": "BAR RESTAURANTE"
+    },
+    {
+      "id": 270107602,
+      "nombre": "GAGO III",
+      "lat": 40.465607756939214,
+      "lng": -3.692075778208316,
+      "consumo": 720,
+      "direccion": "CALLE CONDE DE SERRALLO 1",
+      "tipo": "CAFETERIA"
+    },
+    {
+      "id": 270108154,
+      "nombre": "S/R",
+      "lat": 40.47369577401221,
+      "lng": -3.6878205086183877,
+      "consumo": 4500,
+      "direccion": "PASEO CASTELLANA 251",
+      "tipo": "RESTAURANTE"
+    },
+    {
+      "id": 270108363,
+      "nombre": "BAR SIMAL",
+      "lat": 40.47158509425234,
+      "lng": -3.693955386645578,
+      "consumo": 1700,
+      "direccion": "CALLE GERANIOS 25",
+      "tipo": "BAR CON COCINA"
+    },
+    {
+      "id": 270107848,
+      "nombre": "RESTAURANTE SOTERO",
+      "lat": 40.46606142129464,
+      "lng": -3.6958242061693936,
+      "consumo": 4900,
+      "direccion": "CALLE MANUEL MARCHAMALO 12",
+      "tipo": "RESTAURANTE"
+    },
+    {
+      "id": 270108001,
+      "nombre": "CAFETERIA SOLAIRE",
+      "lat": 40.46863379264819,
+      "lng": -3.689180546219934,
+      "consumo": 3800,
+      "direccion": "PASEO CASTELLANA 199",
+      "tipo": "BAR RESTAURANTE"
+    },
+    {
+      "id": 270108048,
+      "nombre": "PUERTA DE GREDOS",
+      "lat": 40.471179237159326,
+      "lng": -3.6884652908806794,
+      "consumo": 3600,
+      "direccion": "PASEO CASTELLANA 221",
+      "tipo": "BAR RESTAURANTE"
+    },
+    {
+      "id": 270108156,
+      "nombre": "LA FUENTONA",
+      "lat": 40.47380253283157,
+      "lng": -3.687721344210115,
+      "consumo": 3700,
+      "direccion": "PASEO CASTELLANA 253",
+      "tipo": "BAR RESTAURANTE"
+    },
+    {
+      "id": 270108376,
+      "nombre": "CAFETERIA JG 73",
+      "lat": 40.470696572295076,
+      "lng": -3.6912312200939996,
+      "consumo": 690,
+      "direccion": "CALLE MARTIRES DE LA VENTILLA 73",
+      "tipo": "CAFETERIA"
+    },
+    {
+      "id": 270197240,
+      "nombre": "BAR JULIO",
+      "lat": 40.466568185329464,
+      "lng": -3.6948583431590416,
+      "consumo": 1650,
+      "direccion": "CALLE GONZALEZ SOLA 1",
+      "tipo": "BAR CON COCINA"
+    },
+    {
+      "id": 270210018,
+      "nombre": "ASADOR EL MOLINO",
+      "lat": 40.46593046277422,
+      "lng": -3.6921415629885517,
+      "consumo": 5400,
+      "direccion": "CALLE CONDE DE SERRALLO 1",
+      "tipo": "RESTAURANTE"
+    },
+    {
+      "id": 270239523,
+      "nombre": "HOKU PERU",
+      "lat": 40.465612332313476,
+      "lng": -3.6913978908442675,
+      "consumo": 3300,
+      "direccion": "CALLE BRAVO MURILLO 371",
+      "tipo": "BAR RESTAURANTE"
+    },
+    {
+      "id": 270273711,
+      "nombre": "LA MONTAÑESA",
+      "lat": 40.46918951086882,
+      "lng": -3.698383854027875,
+      "consumo": 1750,
+      "direccion": "CALLE ROSARIO ROMERO 12",
+      "tipo": "BAR CON COCINA"
+    },
+    {
+      "id": 270304683,
+      "nombre": "BAR LA SIRENA",
+      "lat": 40.469824096081744,
+      "lng": -3.692794670842049,
+      "consumo": 1680,
+      "direccion": "CALLE CAÑAVERAL 75",
+      "tipo": "BAR CON COCINA"
+    },
+    {
+      "id": 270322823,
+      "nombre": "CAFE LATE",
+      "lat": 40.46534901311955,
+      "lng": -3.69303800892374,
+      "consumo": 1550,
+      "direccion": "CALLE BRAVO MURILLO 359",
+      "tipo": "BAR CON COCINA"
+    }
+  ]

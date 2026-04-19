@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Panel de control */
+.control-panel {
+    width: 320px;
+    background: white;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    overflow-y: auto;
+    z-index: 10;
+}
+
+.control-panel h1 {
+    font-size: 1.5rem;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #7f8c8d;
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ecf0f1;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #34495e;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background: #e67e22;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background: #d35400;
+}
+
+/* Panel de estadísticas */
+.stats-panel {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.stats-panel h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+#statsContent {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+#statsContent p {
+    margin: 5px 0;
+}
+
+/* Info panel */
+.info {
+    background: #ecf0f1;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.info h4 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.info ul {
+    margin-left: 20px;
+    font-size: 0.85rem;
+    color: #555;
+}
+
+.info li {
+    margin: 5px 0;
+}
+
+/* Mapa */
+#map {
+    flex: 1;
+    height: 100vh;
+}
+
+/* Estilos para popups */
+.local-popup {
+    font-size: 12px;
+    min-width: 200px;
+}
+
+.local-popup strong {
+    font-size: 14px;
+    color: #e67e22;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    
+    .control-panel {
+        width: 100%;
+        max-height: 40vh;
+    }
+    
+    #map {
+        height: 60vh;
+    }
+}

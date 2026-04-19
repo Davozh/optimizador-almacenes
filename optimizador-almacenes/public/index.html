@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optimizador de Almacenes - Distribución de Alimentos</title>
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Panel de control -->
+        <div class="control-panel">
+            <h1>🏪 Optimizador de Almacenes</h1>
+            <p class="subtitle">Para distribución de alimentos</p>
+            
+            <div class="input-group">
+                <label for="numAlmacenes">Número de almacenes:</label>
+                <input type="number" id="numAlmacenes" min="1" max="30" value="3" step="1">
+                <button id="calcularBtn" class="btn-primary">🔍 Calcular ubicación óptima</button>
+            </div>
+            
+            <div class="stats-panel" id="statsPanel">
+                <h3>📊 Estadísticas</h3>
+                <div id="statsContent">
+                    <p>Cargando datos...</p>
+                </div>
+            </div>
+            
+            <div class="info">
+                <h4>ℹ️ Instrucciones:</h4>
+                <ul>
+                    <li>✅ Los círculos naranjas son los locales</li>
+                    <li>✅ El tamaño del círculo = consumo de alimentos</li>
+                    <li>✅ Los marcadores rojos son los almacenes óptimos</li>
+                    <li>✅ Haz clic en cualquier local para ver detalles</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Mapa -->
+        <div id="map"></div>
+    </div>
+    
+    <!-- Scripts -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
